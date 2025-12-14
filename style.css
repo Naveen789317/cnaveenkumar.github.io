@@ -1,0 +1,27 @@
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f8fafc;
+color:#1e293b;
+}
+header{
+background:#020617;
+color:white;
+padding:40px;
+text-align:center;
+}
+section{
+background:white;
+margin:20px auto;
+padding:25px;
+max-width:900px;
+border-radius:8px;
+}
+h3{color:#020617}
+article{margin-bottom:15px}
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:10px;
+}
